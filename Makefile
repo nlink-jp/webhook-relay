@@ -133,6 +133,7 @@ verify-release:
 			echo "verify-release: FAIL — the $$os-$$arch binary embeds the builder's home-directory paths."; \
 			echo "  make build-all passes -trimpath; a GOFLAGS override or a hand-run go build removed it."; rc=1; fi; \
 	done; rm -rf "$$tmp"; exit $$rc
+	@scripts/verify-build-paths.py "$(DIST_DIR)" "$(VERSION)"
 	@echo "verify-release: OK ($(VERSION), notarized, unpacks, runs, reports its version, clean linux archives, no builder paths)"
 
 test:
