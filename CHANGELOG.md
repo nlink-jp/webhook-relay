@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Fixed
+
+- `golang.org/x/net` is v0.64.0, which fixes GO-2026-7051 (excessive CPU use while
+  processing internationalized host names). `govulncheck` reports the call as
+  reachable from this tool.
+- The container image is built with Go 1.27.5.
+
 ## [0.3.2] - 2026-11-24
 
 ### Changed

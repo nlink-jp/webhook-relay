@@ -4,7 +4,7 @@
 # line of go.mod or the build stops at `go mod download` — golang:1.24 did,
 # from the day go.mod moved to 1.26. Move the tag, the digest and go.mod
 # together, to a release whose standard library has the fixes published so far.
-FROM golang:1.27.4-alpine@sha256:0a5f7fe796599ff487605987432e7619ae45beeb2fba4c2ce0b907879932aebf AS builder
+FROM golang:1.27.5-alpine@sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa AS builder
 
 WORKDIR /build
 COPY go.mod go.sum ./
