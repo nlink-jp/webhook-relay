@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.3.3] - 2026-12-31
+
 ### Fixed
 
 - `golang.org/x/net` is v0.64.0, which fixes GO-2026-7051 (excessive CPU use while
